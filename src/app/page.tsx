@@ -120,7 +120,7 @@ const NAV = [
 const TOP_LINKS: Link[] = [
   { label: "email", href: "mailto:dhruvh0530@gmail.com" },
   { label: "github", href: "https://github.com/dhruv-0512" },
-  { label: "linkedin", href: "https://www.linkedin.com/in/dhruvtrivedi/" },
+  { label: "linkedin", href: "https://www.linkedin.com/in/dhruvhtrivedi/" },
   { label: "résumé", href: "/dhruv.pdf" },
 ];
 
@@ -265,7 +265,7 @@ export default function Home() {
                   <a href="https://github.com/dhruv-0512" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">github.com/dhruv-0512</a>
                 </div>
                 <div>
-                  <a href="https://www.linkedin.com/in/dhruvtrivedi/" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">linkedin.com/in/dhruvtrivedi</a>
+                  <a href="https://www.linkedin.com/in/dhruvhtrivedi/" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">linkedin.com/in/dhruvhtrivedi</a>
                 </div>
                 <div>
                   <a href="/dhruv.pdf" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">résumé.pdf</a>
